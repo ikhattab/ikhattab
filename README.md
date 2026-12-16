@@ -13,11 +13,11 @@ Software engineer in Cairo. I write about code, tools, and the things I learn al
 #### Recent writing
 
 <!-- posts:start -->
+- [How Favicons Fly Into Links With CSS](https://ihabkhattab.com/blog/scroll-driven-favicons-css/)
 - [How Favicons Fly Into Links With Three.js](https://ihabkhattab.com/blog/scroll-driven-favicons-threejs/)
 - [What peerDependencies Actually Protect You From](https://ihabkhattab.com/blog/what-peerdependencies-actually-protect-you-from/)
 - [How the Browser Draws a Frame](https://ihabkhattab.com/blog/how-the-browser-draws-a-frame/)
 - [I Set the Spinner Before the Work. Why Doesn't It Show?](https://ihabkhattab.com/blog/the-spinner-that-never-shows/)
-- [We Deployed an Hour Ago. Why Do Users Still See the Old Version?](https://ihabkhattab.com/blog/deployed-but-users-see-the-old-version/)
 <!-- posts:end -->
 
 [All posts](https://ihabkhattab.com/blog/) · [TIL](https://ihabkhattab.com/til/) · [RSS](https://ihabkhattab.com/rss.xml) · [X](https://x.com/HO_BA) · [LinkedIn](https://www.linkedin.com/in/ihabkhattab/)
